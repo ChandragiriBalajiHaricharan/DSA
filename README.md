@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0049-group-anagrams) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0242-valid-anagram) |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0051-n-queens) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
