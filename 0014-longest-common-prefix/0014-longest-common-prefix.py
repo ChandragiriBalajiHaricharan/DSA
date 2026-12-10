@@ -1,10 +1,14 @@
 class Solution(object):
     def longestCommonPrefix(self, strs):
-        if not strs:
+        if "" in strs:
             return ""
-        for i in range(len(strs[0])):
-            ch = strs[0][i]
-            for word in strs:
-                if i == len(word) or word[i] != ch:
-                    return strs[0][:i]
-        return strs[0]
+        
+        prefix = strs[0]
+        for string in strs[1:]:
+            while string.find(prefix) != 0:
+                prefix = prefix[:-1]
+                if not prefix:
+                    return ""
+        return prefix
+
+        
