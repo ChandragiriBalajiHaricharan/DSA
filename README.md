@@ -161,4 +161,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0595-big-countries](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0595-big-countries) |
+| [0596-classes-with-at-least-5-students](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
