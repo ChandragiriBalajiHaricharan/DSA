@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [1480-running-sum-of-1d-array](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0036-valid-sudoku) |
+| [1672-richest-customer-wealth](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/1672-richest-customer-wealth) |
 ## Union-Find
 |  |
 | ------- |
