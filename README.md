@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0643-maximum-average-subarray-i](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0929-unique-email-addresses](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0929-unique-email-addresses) |
 | [1480-running-sum-of-1d-array](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0567-permutation-in-string) |
+| [0929-unique-email-addresses](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0929-unique-email-addresses) |
 ## String
 |  |
 | ------- |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0567-permutation-in-string) |
+| [0929-unique-email-addresses](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0929-unique-email-addresses) |
 ## Sorting
 |  |
 | ------- |
