@@ -5,6 +5,5 @@ class Solution(object):
         :type b: str
         :rtype: str
         """        
-        total = int(a, 2) + int(b, 2)
-        return (bin(total)[2:])
+        return bin(int(a, 2) + int(b, 2))[2:]
         
