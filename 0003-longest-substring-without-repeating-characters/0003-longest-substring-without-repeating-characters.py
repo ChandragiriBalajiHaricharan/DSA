@@ -1,13 +1,22 @@
 class Solution(object):
     def lengthOfLongestSubstring(self, s):
-        seen = set()
-        left = 0
-        best = 0
-        for right in range(len(s)):
-            while s[right] in seen:
-                seen.remove(s[left])
-                left += 1
-            seen.add(s[right])
-            best = max(best, right - left + 1)
+        """
+        :type s: str
+        :rtype: int
+        """
+        n = len(s)
+        distinct = len(set(s))
+        last = [-1] * 128
+        start = best = 0
+        for i, c in enumerate(s):
+            code = ord(c)
+            if last[code] >= start:
+                start = last[code] + 1
+                if best >= n - start:
+                    break
+            last[code] = i
+            if i - start + 1 > best:
+                best = i - start + 1
+                if best == distinct:
+                    break
         return best
-        
