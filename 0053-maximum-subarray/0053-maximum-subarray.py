@@ -1,9 +1,15 @@
 class Solution(object):
     def maxSubArray(self, nums):
-        n = len(nums)
-        current_sum = nums[0]
-        max_sum = nums[0]
-        for i in range(1,n):
-            current_sum = max(nums[i],current_sum+nums[i])
-            max_sum = max(max_sum,current_sum)
-        return max_sum
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        total = 0
+        result = nums[0]
+        for num in  nums:
+            if total < 0:
+               total = 0
+            total += num
+            if result < total:
+                result = total
+        return result
