@@ -4,15 +4,20 @@ class Solution(object):
         :type prices: List[int]
         :rtype: int
         """
-        profit=0
-        max_profit=0
-        cheapest=1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-        for left in range(len(prices)):
-            cheapest=min(cheapest,prices[left])
-            profit=prices[left]-cheapest
-            max_profit=max(max_profit,profit)
-        if max_profit<0:
+        if len(prices) == 1:
             return 0
-        else:
-            return max_profit
-        
+
+        best = 0
+        mn = prices[0]
+        mx = prices[0]
+
+        for i in prices:
+            if i < mn:
+                mn = i
+                mx = i
+            if i > mx:
+                mx = i
+                best = max(best, mx - mn)
+
+        return best
+                
