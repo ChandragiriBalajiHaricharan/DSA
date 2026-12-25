@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ChandragiriBalajiHaricharan/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Sliding Window
 |  |
